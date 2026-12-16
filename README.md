@@ -1,19 +1,19 @@
-[![Simon Gementiza — Full-stack developer in Cebu, Philippines](art/cover.png)](https://saiimonn.xaria.dev/)
+## hey, i'm sai
 
-Hi, I’m **Sai**. I study computer science at the University of San Carlos and build web apps with Laravel as a software engineering intern at **EvoTech Software Solutions**.
+I study CS at the University of San Carlos in Cebu. I’m also a software engineering intern at EvoTech, where I work on a Laravel app for Amazon sellers.
 
-[Portfolio ↗](https://saiimonn.xaria.dev/) &nbsp; · &nbsp; [LinkedIn ↗](https://www.linkedin.com/in/simon-gabriel-gementiza-9abb59279/)
+[portfolio](https://saiimonn.xaria.dev/) · [linkedin](https://www.linkedin.com/in/simon-gabriel-gementiza-9abb59279/)
 
-## Selected work
+### Our study notes somehow ended up with multiplayer
 
-<img src="art/chronos.png" width="30" height="30" align="absmiddle" alt=""> &nbsp; **[Chronos](https://github.com/saiimonn/Chronos)** &nbsp; · &nbsp; Python, FastAPI, React
+A classmate and I had an HTML page of notes and a separate app for graph theory. We put them together and kept adding things we wanted for our other classes. That’s [Study Hub](https://studyhub.dcism.org/).
 
-For our thesis, we built a class scheduler that learns from past timetables and uses a genetic algorithm to assign instructors, rooms, and time slots.
+<a href="https://studyhub.dcism.org/"><img src="screenshots/visualizer.png" width="49%" alt="Study Hub showing a linked list alongside its C code"></a>
+<a href="https://studyhub.dcism.org/"><img src="screenshots/battle.png" width="49%" alt="The lobby for a live quiz in Study Hub"></a>
 
-<img src="art/study.png" width="30" height="30" align="absmiddle" alt=""> &nbsp; **[Study Hub](https://studyhub.dcism.org/)** &nbsp; · &nbsp; Next.js, Supabase
+You can step through a C program to see where a pointer goes, or race your classmates in a live quiz.
 
-A classmate and I built Study Hub for our CS courses. You can trace pointers as a C program runs or challenge friends to a live quiz.
+### Elsewhere
 
-<img src="art/nook.png" width="30" height="30" align="absmiddle" alt=""> &nbsp; **[Nook](https://www.nookph.app/)** &nbsp; · &nbsp; Flutter, Next.js, Supabase
-
-I worked on both sides of this Cebu café guide. Visitors can find and save cafés in the app, and owners can update their menus and hours online.
+- **[Chronos](https://github.com/saiimonn/Chronos)** is our thesis. It looks at old timetables to learn which professors usually teach on Tuesday mornings and uses patterns like that to build next term’s schedule.
+- **[Nook](https://www.nookph.app/)** is a café guide for Cebu. I worked on the Flutter app for visitors and the site where café owners keep their menus and hours up to date.
