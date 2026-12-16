@@ -1,7 +1,7 @@
 <a href="https://saiimonn.xaria.dev/">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/dark.png">
-    <img src="assets/light.png" width="100%" alt="Simon Gementiza — Full-stack developer in Cebu, Philippines">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ascii-spider-dark.png">
+    <img src="assets/ascii-spider-light.png" width="100%" alt="Simon Gementiza — Full-stack developer in Cebu, Philippines">
   </picture>
 </a>
 
