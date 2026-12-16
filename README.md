@@ -1,7 +1,9 @@
 <a href="https://saiimonn.xaria.dev/">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/ascii-spider-dark.png">
-    <img src="assets/ascii-spider-light.png" width="100%" alt="Simon Gementiza — Full-stack developer in Cebu, Philippines">
+    <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/ascii-spider-dark.png">
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/ascii-spider-light.png">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ascii-spider-dark.webp">
+    <img src="assets/ascii-spider-light.webp" width="100%" alt="Simon Gementiza — Full-stack developer in Cebu, Philippines">
   </picture>
 </a>
 
