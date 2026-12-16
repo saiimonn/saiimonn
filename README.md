@@ -1,22 +1,19 @@
-[![Sai — Simon Gementiza, full-stack developer. A pixel cat floats above a city at sunset.](art/sai.svg)](https://saiimonn.xaria.dev/)
+[![Simon Gementiza — Full-stack developer in Cebu, Philippines](art/cover.png)](https://saiimonn.xaria.dev/)
 
-I’m **Sai**, a full-stack developer in Cebu, Philippines. I study computer science at the University of San Carlos and build Laravel features as a software engineering intern at **EvoTech Software Solutions**.
+Hi, I’m **Sai**. I study computer science at the University of San Carlos and build web apps with Laravel as a software engineering intern at **EvoTech Software Solutions**.
 
-[![World 01 · Chronos — Python, FastAPI, React](art/chronos.svg)](https://github.com/saiimonn/Chronos)
+[Portfolio ↗](https://saiimonn.xaria.dev/) &nbsp; · &nbsp; [LinkedIn ↗](https://www.linkedin.com/in/simon-gabriel-gementiza-9abb59279/)
 
-**[Chronos](https://github.com/saiimonn/Chronos)** is our thesis project. We use patterns from past class schedules to guide a genetic algorithm as it assigns instructors, rooms, and time slots.
+## Selected work
 
-[![World 02 · Study Hub — Next.js, Supabase](art/study.svg)](https://studyhub.dcism.org/)
+<img src="art/chronos.png" width="30" height="30" align="absmiddle" alt=""> &nbsp; **[Chronos](https://github.com/saiimonn/Chronos)** &nbsp; · &nbsp; Python, FastAPI, React
 
-**[Study Hub](https://studyhub.dcism.org/)** is a study app a classmate and I built for our CS courses. Step through a C program to see where each pointer points, or race friends in a live quiz.
+For our thesis, we built a class scheduler that learns from past timetables and uses a genetic algorithm to assign instructors, rooms, and time slots.
 
-[![World 03 · Nook — Flutter, Next.js, Supabase](art/nook.svg)](https://www.nookph.app/)
+<img src="art/study.png" width="30" height="30" align="absmiddle" alt=""> &nbsp; **[Study Hub](https://studyhub.dcism.org/)** &nbsp; · &nbsp; Next.js, Supabase
 
-**[Nook](https://www.nookph.app/)** helps people find cafés around Cebu. I worked on the app where visitors save their favorite spots and the portal where owners update menus and hours.
+A classmate and I built Study Hub for our CS courses. You can trace pointers as a C program runs or challenge friends to a live quiz.
 
-[![Continue to my portfolio](art/continue.svg)](https://saiimonn.xaria.dev/)
+<img src="art/nook.png" width="30" height="30" align="absmiddle" alt=""> &nbsp; **[Nook](https://www.nookph.app/)** &nbsp; · &nbsp; Flutter, Next.js, Supabase
 
-<p align="center">
-  <a href="https://saiimonn.xaria.dev/"><strong>Explore my portfolio</strong></a> &nbsp; ✦ &nbsp;
-  <a href="https://www.linkedin.com/in/simon-gabriel-gementiza-9abb59279/">Connect on LinkedIn</a>
-</p>
+I worked on both sides of this Cebu café guide. Visitors can find and save cafés in the app, and owners can update their menus and hours online.
