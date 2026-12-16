@@ -1,18 +1,22 @@
-[![Simon Gementiza — Full-stack developer in Cebu, Philippines](banner.png)](https://saiimonn.xaria.dev/)
+[![Sai — Simon Gementiza, full-stack developer. A pixel cat floats above a city at sunset.](art/sai.svg)](https://saiimonn.xaria.dev/)
 
-Hi, I’m **Sai**. I study computer science at the University of San Carlos and work as a software engineering intern at **EvoTech Software Solutions**. I build web apps with Laravel and TypeScript.
+I’m **Sai**, a full-stack developer in Cebu, Philippines. I study computer science at the University of San Carlos and build Laravel features as a software engineering intern at **EvoTech Software Solutions**.
 
-## Selected work
+[![World 01 · Chronos — Python, FastAPI, React](art/chronos.svg)](https://github.com/saiimonn/Chronos)
 
-**[Chronos](https://github.com/saiimonn/Chronos)** · Python, FastAPI, React<br>
-For our thesis, we built a class scheduler that learns from past timetables and uses a genetic algorithm to find room and faculty assignments with fewer conflicts.
+**[Chronos](https://github.com/saiimonn/Chronos)** is our thesis project. We use patterns from past class schedules to guide a genetic algorithm as it assigns instructors, rooms, and time slots.
 
-**[Study Hub](https://studyhub.dcism.org/)** · Next.js, Supabase<br>
-A classmate and I built a place to practice CS together. Trace pointers as C code runs or race classmates in a live quiz.
+[![World 02 · Study Hub — Next.js, Supabase](art/study.svg)](https://studyhub.dcism.org/)
 
-**[Nook](https://www.nookph.app/)** · Flutter, Next.js, Supabase<br>
-A guide to Cebu’s cafés. I worked on the mobile app for finding and saving spots and the web portal where owners update menus and hours.
+**[Study Hub](https://studyhub.dcism.org/)** is a study app a classmate and I built for our CS courses. Step through a C program to see where each pointer points, or race friends in a live quiz.
 
----
+[![World 03 · Nook — Flutter, Next.js, Supabase](art/nook.svg)](https://www.nookph.app/)
 
-[Portfolio ↗](https://saiimonn.xaria.dev/)  ·  [LinkedIn ↗](https://www.linkedin.com/in/simon-gabriel-gementiza-9abb59279/)
+**[Nook](https://www.nookph.app/)** helps people find cafés around Cebu. I worked on the app where visitors save their favorite spots and the portal where owners update menus and hours.
+
+[![Continue to my portfolio](art/continue.svg)](https://saiimonn.xaria.dev/)
+
+<p align="center">
+  <a href="https://saiimonn.xaria.dev/"><strong>Explore my portfolio</strong></a> &nbsp; ✦ &nbsp;
+  <a href="https://www.linkedin.com/in/simon-gabriel-gementiza-9abb59279/">Connect on LinkedIn</a>
+</p>
